@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - breakerRED
+  - breakerWHITE
+  - lightWHITE
+  - lightYELLOW
+  - switchRED
+  - switchYELLOW
+  - junctionboxRED
+  - junctionboxYELLOW
+  - junctionboxWHITE
+  - BreakerSwitch
+  - LightSwitch
+  - lightWHITE_B
+  - lightYELLOW_B
+  - LightSwitch_1B
+  - LightSwitch_2B
+  - junctionboxWHITE B
+  - junctionboxYELLOW B
+  - Port
+  - lightWHITE_C
+  - lightYELLOW_C
+  - LightSwitch_1C
+  - LightSwitch_2C
+  - LightSwitch_3C
+  - junctionboxWHITE C
+  - junctionboxYELLOW B 1
+  - junctionboxYELLOW B 2
+  - junctionboxYELLOW B 3
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Light Layer 1
+  - Light Layer 2
+  - Light Layer 3
+  - Light Layer 4
+  - Light Layer 5
+  - Light Layer 6
+  - Light Layer 7
